@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Lokesh Buddepu | Java Full Stack Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════
+     NAVIGATION
+════════════════════════════════════════════ -->
+<header class="site-header" id="siteHeader">
+  <nav class="nav">
+    <a href="#hero" class="nav-brand">L<span class="brand-dot">.</span></a>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="#hero"       class="nav-item">Home</a></li>
+      <li><a href="#about"      class="nav-item">About</a></li>
+      <li><a href="#skills"     class="nav-item">Skills</a></li>
+      <li><a href="#experience" class="nav-item">Experience</a></li>
+      <li><a href="#projects"   class="nav-item">Projects</a></li>
+      <li><a href="#contact"    class="nav-item">Contact</a></li>
+    </ul>
+    <a href="resume.pdf" download class="nav-cta">Download CV</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<!-- ═══════════════════════════════════════════
+     HERO
+════════════════════════════════════════════ -->
+<section id="hero" class="hero">
+  <div class="hero-bg-grid"></div>
+  <div class="container hero-inner">
+
+    <div class="hero-text">
+      <div class="hero-eyebrow">👋 Hello, I'm</div>
+      <h1 class="hero-name">Lokesh Buddepu</h1>
+      <div class="hero-title-row">
+        <span class="hero-title-bar"></span>
+        <span class="hero-title-text">Java Full Stack Developer</span>
+      </div>
+      <p class="hero-desc">
+        I design and build robust web applications end-to-end —
+        specializing in Java, Spring Boot, microservices, and databases.
+        Building scalable software solutions and participating in national-level hackathons.
+      </p>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">3rd</span><span class="stat-lbl">Year CSE</span></div>
+        <div class="stat"><span class="stat-num">5+</span><span class="stat-lbl">Projects</span></div>
+        <div class="stat"><span class="stat-num">2+</span><span class="stat-lbl">Hackathons</span></div>
+        <div class="stat"><span class="stat-num">KLU</span><span class="stat-lbl">University</span></div>
+      </div>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact"  class="btn btn-ghost">Hire Me</a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="avatar-ring">
+        <div class="avatar-glow"></div>
+        <img
+          src="https://ui-avatars.com/api/?name=Lokesh+Buddepu&background=6366f1&color=fff&size=220&bold=true&font-size=0.35"
+          alt="Lokesh Buddepu"
+          class="avatar-img"
+        />
+      </div>
+      <div class="hero-badge badge-top">
+        <span class="badge-icon">⚡</span>
+        <span class="badge-txt">Open to Work</span>
+      </div>
+      <div class="hero-badge badge-bot">
+        <span class="badge-icon">🏆</span>
+        <span class="badge-txt">SIH Participant</span>
+      </div>
+    </div>
+
+  </div>
+  <div class="hero-scroll-hint">
+    <span>Scroll to explore</span>
+    <span class="scroll-arrow">↓</span>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     ABOUT
+════════════════════════════════════════════ -->
+<section id="about" class="section about-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Who I Am</span>
+      <h2 class="section-title">About Me</h2>
+    </div>
+
+    <div class="about-grid">
+      <!-- Left – Bio card -->
+      <div class="about-bio-card">
+        <div class="bio-photo-wrap">
+          <img
+            src="https://ui-avatars.com/api/?name=Lokesh+Buddepu&background=6366f1&color=fff&size=180&bold=true&font-size=0.35"
+            alt="Lokesh Buddepu"
+            class="bio-photo"
+          />
+          <div class="bio-photo-badge">Java Full Stack Dev</div>
+        </div>
+        <div class="bio-info-table">
+          <div class="bio-row"><span class="bio-key">📍 Location</span><span class="bio-val">Andhra Pradesh, India</span></div>
+          <div class="bio-row"><span class="bio-key">🏫 University</span><span class="bio-val">KL University</span></div>
+          <div class="bio-row"><span class="bio-key">🎓 Degree</span><span class="bio-val">B.Tech 3rd Year CSE</span></div>
+          <div class="bio-row"><span class="bio-key">💼 Status</span><span class="bio-val available-dot">Open for Internships</span></div>
+          <div class="bio-row"><span class="bio-key">🌐 Languages</span><span class="bio-val">English, Telugu, Hindi</span></div>
+        </div>
+        <a href="resume.pdf" download class="btn btn-primary btn-full">Download Resume ↓</a>
+      </div>
+
+      <!-- Right – Story + Objective -->
+      <div class="about-story">
+        <h3 class="story-heading">My Story</h3>
+        <p>
+          I am a passionate Computer Science and Engineering student at KL University, currently in my 3rd year.
+          My journey into software development started with a fascination for solving logical problems, which led me
+          to specialize in Java Full Stack development.
+        </p>
+        <p>
+          I specialize in the <strong>Java Enterprise ecosystem</strong> — using Spring Boot for robust microservices and backends,
+          MySQL for database design, and modern front-end technologies for responsive user experiences. I actively participate in
+          national hackathons like the Smart India Hackathon (SIH), where I co-developed the Career Assessment Tool.
+        </p>
+
+        <div class="objective-block">
+          <div class="obj-icon">🎯</div>
+          <div>
+            <h4>Career Objective</h4>
+            <p>
+              To secure a challenging software engineering internship or entry-level role where I can leverage my
+              Java Full Stack skills and problem-solving abilities. Eager to contribute to building production-grade backend
+              systems and collaborative products.
+            </p>
+          </div>
+        </div>
+
+        <div class="about-highlights">
+          <div class="highlight-item">
+            <span class="hl-icon">🚀</span>
+            <div><strong>Fast Learner</strong><p>Learnt Spring Boot, Hibernate, and MySQL integration rapidly</p></div>
+          </div>
+          <div class="highlight-item">
+            <span class="hl-icon">🤝</span>
+            <div><strong>Hackathon Enthusiast</strong><p>Smart India Hackathon participant; love team building</p></div>
+          </div>
+          <div class="highlight-item">
+            <span class="hl-icon">📈</span>
+            <div><strong>Problem Solver</strong><p>Built and deployed tools like Career & Student Assessment platforms</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     SKILLS
+════════════════════════════════════════════ -->
+<section id="skills" class="section skills-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">What I Know</span>
+      <h2 class="section-title">Skills &amp; Technologies</h2>
+    </div>
+
+    <div class="skills-layout">
+
+      <!-- Skill bars -->
+      <div class="skill-bars-col">
+        <h3 class="skills-sub">Core Proficiency</h3>
+        <div class="skill-bar-list">
+          <div class="skill-bar-item">
+            <div class="sb-meta"><span>Java / OOPs</span><span>92%</span></div>
+            <div class="sb-track"><div class="sb-fill" data-w="92"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="sb-meta"><span>Spring Boot / Hibernate</span><span>88%</span></div>
+            <div class="sb-track"><div class="sb-fill" data-w="88"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="sb-meta"><span>MySQL / Relational DBs</span><span>85%</span></div>
+            <div class="sb-track"><div class="sb-fill" data-w="85"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="sb-meta"><span>HTML5 &amp; CSS3</span><span>90%</span></div>
+            <div class="sb-track"><div class="sb-fill" data-w="90"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="sb-meta"><span>JavaScript / Web Dev</span><span>85%</span></div>
+            <div class="sb-track"><div class="sb-fill" data-w="85"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="sb-meta"><span>REST APIs</span><span>88%</span></div>
+            <div class="sb-track"><div class="sb-fill" data-w="88"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="sb-meta"><span>Git &amp; GitHub</span><span>80%</span></div>
+            <div class="sb-track"><div class="sb-fill" data-w="80"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tag clouds by category -->
+      <div class="skill-tags-col">
+        <div class="skill-category">
+          <h4 class="cat-title"><span class="cat-dot dot-blue"></span>Frontend</h4>
+          <div class="tag-row">
+            <span class="stag">HTML5</span><span class="stag">CSS3</span>
+            <span class="stag">JavaScript</span><span class="stag">Bootstrap</span>
+            <span class="stag">Vanilla CSS</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h4 class="cat-title"><span class="cat-dot dot-green"></span>Backend</h4>
+          <div class="tag-row">
+            <span class="stag">Java</span><span class="stag">Spring Boot</span>
+            <span class="stag">Hibernate</span><span class="stag">JPA</span>
+            <span class="stag">JDBC</span><span class="stag">REST APIs</span>
+            <span class="stag">Node.js (Express)</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h4 class="cat-title"><span class="cat-dot dot-purple"></span>Database</h4>
+          <div class="tag-row">
+            <span class="stag">MySQL</span><span class="stag">SQL Server</span>
+            <span class="stag">DBMS Concepts</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h4 class="cat-title"><span class="cat-dot dot-orange"></span>Tools &amp; IDEs</h4>
+          <div class="tag-row">
+            <span class="stag">Git</span><span class="stag">GitHub</span>
+            <span class="stag">IntelliJ IDEA</span><span class="stag">Eclipse</span>
+            <span class="stag">VS Code</span><span class="stag">Postman</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     EXPERIENCE
+════════════════════════════════════════════ -->
+<section id="experience" class="section exp-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">My Journey</span>
+      <h2 class="section-title">Work Experience</h2>
+    </div>
+    <div class="timeline" id="experienceList">
+      <p class="loading-msg">Loading experience...</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     PROJECTS
+════════════════════════════════════════════ -->
+<section id="projects" class="section projects-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">What I've Built</span>
+      <h2 class="section-title">Projects</h2>
+    </div>
+
+    <!-- Filter Tabs -->
+    <div class="filter-bar">
+      <button class="filter-btn active" data-cat="All">All</button>
+      <button class="filter-btn" data-cat="Full Stack">Full Stack</button>
+      <button class="filter-btn" data-cat="Frontend">Frontend</button>
+      <button class="filter-btn" data-cat="SaaS">SaaS</button>
+      <button class="filter-btn" data-cat="Mobile">Mobile</button>
+      <button class="filter-btn" data-cat="Finance">Finance</button>
+    </div>
+
+    <!-- Add project toggle -->
+    <div class="add-bar">
+      <button class="btn btn-outline-sm" id="toggleFormBtn">+ Add Project</button>
+    </div>
+
+    <!-- Project Form -->
+    <div class="pf-wrapper" id="pfWrapper" style="display:none">
+      <div class="pf-header">
+        <h3 id="pfTitle">Add New Project</h3>
+        <button class="pf-close" id="pfClose">✕</button>
+      </div>
+      <form id="projectForm" class="pf-form">
+        <input type="hidden" id="pid"/>
+        <div class="pf-row">
+          <div class="form-field">
+            <label>Title *</label>
+            <input type="text" id="pTitle" placeholder="Project name" required/>
+          </div>
+          <div class="form-field">
+            <label>Category</label>
+            <select id="pCat">
+              <option>Full Stack</option><option>Frontend</option>
+              <option>Backend</option><option>SaaS</option>
+              <option>Mobile</option><option>Finance</option>
+              <option>Web App</option><option>Real-Time</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-field">
+          <label>Description *</label>
+          <textarea id="pDesc" rows="3" placeholder="What does this project do?" required></textarea>
+        </div>
+        <div class="form-field">
+          <label>Technologies Used *</label>
+          <input type="text" id="pTech" placeholder="e.g. React, Node.js, MySQL" required/>
+        </div>
+        <div class="pf-row">
+          <div class="form-field">
+            <label>Live URL</label>
+            <input type="url" id="pLive" placeholder="https://..."/>
+          </div>
+          <div class="form-field">
+            <label>GitHub URL</label>
+            <input type="url" id="pGit" placeholder="https://github.com/..."/>
+          </div>
+          <div class="form-field">
+            <label>Status</label>
+            <select id="pStatus">
+              <option>Completed</option>
+              <option>In Progress</option>
+              <option>On Hold</option>
+            </select>
+          </div>
+        </div>
+        <div class="pf-actions">
+          <button type="submit" class="btn btn-primary" id="pfSubmit">Add Project</button>
+          <button type="button" class="btn btn-ghost" id="pfCancel">Cancel</button>
+        </div>
+        <p class="form-msg" id="pfMsg"></p>
+      </form>
+    </div>
+
+    <!-- Projects grid (loaded from DB) -->
+    <div class="projects-grid" id="projectsGrid">
+      <p class="loading-msg">Loading projects…</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     CONTACT
+════════════════════════════════════════════ -->
+<section id="contact" class="section contact-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Let's Talk</span>
+      <h2 class="section-title">Get In Touch</h2>
+    </div>
+
+    <div class="contact-grid">
+
+      <!-- Info panel -->
+      <div class="contact-panel">
+        <p class="contact-intro">
+          Whether you have a project idea, a job opportunity, or just want to say hello —
+          my inbox is always open. I typically reply within 24 hours.
+        </p>
+        <div class="contact-links">
+          <a href="mailto:buddepulokesh123@gmail.com" class="clink">
+            <span class="clink-icon">📧</span>
+            <div><strong>Email</strong><span>buddepulokesh123@gmail.com</span></div>
+          </a>
+          <div class="clink">
+            <span class="clink-icon">📍</span>
+            <div><strong>Location</strong><span>Andhra Pradesh, India</span></div>
+          </div>
+          <a href="https://www.linkedin.com/in/lokesh-buddepu-b5067039a" target="_blank" class="clink">
+            <span class="clink-icon">💼</span>
+            <div><strong>LinkedIn</strong><span>linkedin.com/in/lokesh-buddepu-b5067039a</span></div>
+          </a>
+          <a href="https://github.com/buddepulokesh123-gif" target="_blank" class="clink">
+            <span class="clink-icon">🐙</span>
+            <div><strong>GitHub</strong><span>github.com/buddepulokesh123-gif</span></div>
+          </a>
+        </div>
+        <div class="availability-card">
+          <span class="avail-pulse"></span>
+          <span>Currently <strong>available</strong> for freelance &amp; full-time roles</span>
+        </div>
+      </div>
+
+      <!-- Form -->
+      <div class="contact-form-card">
+        <form id="contactForm">
+          <div class="cf-row">
+            <div class="form-field">
+              <label>Your Name *</label>
+              <input type="text" id="cfName" placeholder="Jane Smith" required/>
+            </div>
+            <div class="form-field">
+              <label>Your Email *</label>
+              <input type="email" id="cfEmail" placeholder="jane@company.com" required/>
+            </div>
+          </div>
+          <div class="form-field">
+            <label>Subject</label>
+            <input type="text" id="cfSubject" placeholder="Project inquiry / Job opportunity / ..."/>
+          </div>
+          <div class="form-field">
+            <label>Message *</label>
+            <textarea id="cfMessage" rows="5" placeholder="Tell me about your project or opportunity..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="cfSubmit">Send Message →</button>
+          <p class="form-msg" id="cfMsg"></p>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════════ -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="nav-brand">L<span class="brand-dot">.</span></span>
+      <p>Java Full Stack Developer · KL University</p>
+    </div>
+    <div class="footer-links">
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <p class="footer-copy">© 2026 Lokesh Buddepu. Built with Node.js, Express &amp; MySQL.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
